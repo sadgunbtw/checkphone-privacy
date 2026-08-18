@@ -3,66 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CheckPhone Tests — Privacy Policy</title>
+<title>Pioneer24 Diagnostic — used-device intake &amp; hardware checks</title>
+<meta name="description" content="Pioneer24 Diagnostic: guided hardware inspection for used-device intake. 12–17 on-device checks, Pioneer Score 0–100, fully offline.">
 <style>
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:720px;
-margin:0 auto;padding:32px 20px;color:#1f2430;line-height:1.55}
-h1{font-size:26px}h2{font-size:19px;margin-top:28px}
-.muted{color:#6b7280;font-size:14px}
-hr{border:none;border-top:1px solid #e5e7eb;margin:36px 0}
+:root{--purple:#4c2c92;--purple-d:#2e1862;--yellow:#ffd60a;--ink:#1f2430;--muted:#6b7280}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:var(--ink);line-height:1.55}
+.hero{background:linear-gradient(180deg,var(--purple),var(--purple-d));color:#fff;text-align:center;padding:56px 20px 48px}
+.hero .logo{display:inline-grid;place-items:center;width:76px;height:76px;border-radius:20px;background:var(--yellow);color:var(--purple);font-size:40px;font-weight:800;margin-bottom:18px}
+.hero h1{margin:0 0 10px;font-size:34px}
+.hero p{margin:0 auto;max-width:640px;color:#e8e2f7}
+.hero .tag{display:inline-block;margin-top:18px;background:var(--yellow);color:var(--purple-d);font-weight:700;border-radius:999px;padding:8px 18px}
+main{max-width:880px;margin:0 auto;padding:40px 20px}
+h2{font-size:22px;margin:36px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;padding:0;margin:16px 0;list-style:none}
+.grid li{background:#f5f3fb;border-radius:12px;padding:14px 16px}
+.grid b{color:var(--purple)}
+.shots{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:24px 0}
+.shots img{width:240px;max-width:44vw;border-radius:14px;box-shadow:0 10px 28px rgba(30,15,70,.25)}
+.muted{color:var(--muted);font-size:14px}
+footer{border-top:1px solid #e5e7eb;margin-top:44px;padding:22px 20px;text-align:center}
+footer a{color:var(--purple)}
+hr.sep{border:none;border-top:1px solid #e5e7eb;margin:44px 0}
 </style>
 </head>
 <body>
-<h1>CheckPhone Tests — Privacy Policy</h1>
-<p class="muted">Effective date: July 28, 2026</p>
+<div class="hero">
+  <div class="logo">П</div>
+  <h1>Pioneer24 Diagnostic</h1>
+  <p>A professional used-device intake tool for the Pioneer24 trade-in and pawnshop network.
+  Guided hardware inspection on iPhone and iPad — ending in a Pioneer Score 0–100 and an
+  on-device technical-condition report.</p>
+  <div class="tag">12–17 on-device checks · fully offline</div>
+</div>
+<main>
+  <div class="shots">
+    <img src="shot-welcome.jpg" alt="Welcome screen">
+    <img src="shot-touch.jpg" alt="Touch screen test">
+    <img src="shot-final.jpg" alt="Final Pioneer Score">
+  </div>
 
-<h2>Summary</h2>
-<p><strong>CheckPhone Tests does not collect, transmit, sell, or share any personal data.</strong>
-All hardware diagnostics run entirely on your device.</p>
+  <h2>What it checks</h2>
+  <ul class="grid">
+    <li><b>Display</b> — full-surface touch grid; dead zones show up immediately</li>
+    <li><b>Buttons</b> — volume, power, screenshot: a guided wizard with timers</li>
+    <li><b>Cameras</b> — focus &amp; sharpness against a QR target, front and rear</li>
+    <li><b>Biometrics</b> — Face ID / Touch ID</li>
+    <li><b>Audio</b> — speaker &amp; microphone acoustic loopback</li>
+    <li><b>Sensors</b> — accelerometer, gyroscope, barometer, compass</li>
+    <li><b>Pro hardware</b> — TrueDepth, LiDAR, Taptic Engine where available</li>
+    <li><b>Result</b> — Pioneer Score 0–100, verdict, full pass/skip report</li>
+  </ul>
 
-<h2>What the app does</h2>
-<p>CheckPhone Tests runs interactive hardware checks of your iPhone (touch screen, display,
-cameras, speaker and microphone, motion sensors, Face&nbsp;ID, physical buttons, SIM/cellular).
-The result is a diagnostic report (JSON) saved <em>locally</em> in the app's Documents folder
-on your device.</p>
+  <h2>Built for intake desks — and for training</h2>
+  <p>Staff at 53 locations run the same standard inspection on every incoming device.
+  New employees learn the intake standard on the same guided scenarios: the app leads
+  step by step, with hints and timers instead of a senior mentor. Skipped checks are
+  honestly recorded in the report.</p>
+  <p class="muted">Everything runs on the device. No accounts, no analytics, no network required.</p>
 
-<h2>Data collection</h2>
-<p>None. The app has no accounts, no analytics, no advertising SDKs, no trackers, and makes
-no network requests in normal operation. Camera and microphone are used only during their
-respective hardware tests; test photos and audio snippets are stored locally with the report
-and never uploaded.</p>
+  <hr class="sep">
 
-<h2>Service-center mode (optional, off by default)</h2>
-<p>If a technician explicitly configures the app on their own computer-connected setup, the
-finished report can be transferred to that technician's computer over the local network or
-via USB. This never happens by default and cannot be triggered remotely. Even in this mode,
-data goes only to the technician's computer in front of you — not to us or any third party.</p>
-
-<h2>Data retention & deletion</h2>
-<p>Reports remain on your device until you delete them (Files app → On My iPhone →
-CheckPhone Tests) or uninstall the app. Uninstalling removes all app data.</p>
-
-<h2>Contact</h2>
-<p>Questions: <a href="mailto:desna.gold@gmail.com">desna.gold@gmail.com</a></p>
-
-<hr>
-
-<h1>Политика конфиденциальности (RU)</h1>
-<p class="muted">Действует с 28 июля 2026</p>
-
-<p><strong>CheckPhone Tests не собирает, не передаёт и не продаёт персональные данные.</strong>
-Вся диагностика выполняется на самом устройстве.</p>
-
-<p>Приложение проверяет железо iPhone (экран, камеры, звук, датчики, Face&nbsp;ID, кнопки,
-SIM/связь) и сохраняет отчёт (JSON) локально в папке Documents приложения. Аккаунтов,
-аналитики, рекламы и трекеров нет; сетевых запросов в обычной работе нет. Камера и микрофон
-используются только в момент соответствующего теста, материалы тестов остаются на устройстве.</p>
-
-<p><em>Сервисный режим (по умолчанию выключен):</em> если специалист сервиса явно настроил
-свой стенд, готовый отчёт может быть передан на компьютер этого специалиста по локальной
-сети или кабелю. По умолчанию это не происходит и удалённо не включается.</p>
-
-<p>Отчёты хранятся, пока вы их не удалите (Файлы → На iPhone → CheckPhone Tests) или не
-удалите приложение. Контакт: <a href="mailto:desna.gold@gmail.com">desna.gold@gmail.com</a></p>
+  <h2>Pioneer24 Diagnostic — по-русски</h2>
+  <p>Профессиональный инструмент приёмки б/у смартфонов и планшетов для сети Pioneer24.
+  Пошаговая проверка железа на iPhone и iPad: экран, кнопки, камеры, биометрия, звук,
+  датчики — до 17 проверок. Итог — Пионер-рейтинг 0–100 и отчёт о техсостоянии,
+  который сохраняется на устройстве и передаётся оценщику. Новые сотрудники обучаются
+  стандарту приёмки на тех же управляемых сценариях. Работает полностью офлайн.</p>
+</main>
+<footer>
+  <p><a href="privacy.html">Privacy Policy</a> · Support: <a href="mailto:desna.gold@gmail.com">desna.gold@gmail.com</a></p>
+  <p class="muted">© 2026 Pioneer24</p>
+</footer>
 </body>
 </html>
