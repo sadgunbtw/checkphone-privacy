@@ -1,68 +1,97 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ru">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CheckPhone Tests — Privacy Policy</title>
+<title>Metrity: политика конфиденциальности приложения</title>
 <style>
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:720px;
-margin:0 auto;padding:32px 20px;color:#1f2430;line-height:1.55}
-h1{font-size:26px}h2{font-size:19px;margin-top:28px}
-.muted{color:#6b7280;font-size:14px}
-hr{border:none;border-top:1px solid #e5e7eb;margin:36px 0}
+  body { font-family: Inter, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #080808; background: #fff;
+         max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.55; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  .muted { color: #5b6170; font-size: 14px; }
+  .lead { background: #F3F7FF; border-radius: 12px; padding: 14px 16px; margin: 18px 0; }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  a { color: #2459E3; }
+  hr { border: 0; border-top: 1px solid #e4e7ee; margin: 48px 0; }
 </style>
 </head>
 <body>
-<h1>CheckPhone Tests — Privacy Policy</h1>
-<p class="muted">Effective date: July 28, 2026</p>
 
-<h2>Summary</h2>
-<p><strong>CheckPhone Tests does not collect, transmit, sell, or share any personal data.</strong>
-All hardware diagnostics run entirely on your device.</p>
+<h1>Политика конфиденциальности приложения Metrity</h1>
+<p class="muted">Приложение Metrity для iPhone и iPad. Действует с 4 декабря 2026 года.</p>
 
-<h2>What the app does</h2>
-<p>CheckPhone Tests runs interactive hardware checks of your iPhone (touch screen, display,
-cameras, speaker and microphone, motion sensors, Face&nbsp;ID, physical buttons, SIM/cellular).
-The result is a diagnostic report (JSON) saved <em>locally</em> in the app's Documents folder
-on your device.</p>
+<p class="lead">Metrity не собирает личные данные и не передаёт их нам или третьим лицам. Все проверки выполняются на самом устройстве.</p>
 
-<h2>Data collection</h2>
-<p>None. The app has no accounts, no analytics, no advertising SDKs, no trackers, and makes
-no network requests in normal operation. Camera and microphone are used only during their
-respective hardware tests; test photos and audio snippets are stored locally with the report
-and never uploaded.</p>
+<h2>Что делает приложение</h2>
+<p>Metrity проверяет железо iPhone и iPad: тачскрин и экран, кнопки, камеры и вспышку, Face ID или Touch ID, динамики, микрофон и вибромотор, датчики, GPS, Wi-Fi, Bluetooth, SIM и сотовую связь, память, батарею, процессор и видеоядро. Итог сохраняется в отчёт (файл JSON) в папке приложения на устройстве.</p>
 
-<h2>Service-center mode (optional, off by default)</h2>
-<p>If a technician explicitly configures the app on their own computer-connected setup, the
-finished report can be transferred to that technician's computer over the local network or
-via USB. This never happens by default and cannot be triggered remotely. Even in this mode,
-data goes only to the technician's computer in front of you — not to us or any third party.</p>
+<h2>Чего в приложении нет</h2>
+<p>Аккаунтов, аналитики, рекламы и трекеров. Приложение не создаёт профиль пользователя и не связывает данные с вами.</p>
 
-<h2>Data retention & deletion</h2>
-<p>Reports remain on your device until you delete them (Files app → On My iPhone →
-CheckPhone Tests) or uninstall the app. Uninstalling removes all app data.</p>
+<h2>Разрешения и зачем они нужны</h2>
+<ul>
+  <li><b>Камера:</b> проверка задних и фронтальной камер, вспышки и пыли на объективе. Кадры проверки, если сохраняются, остаются на устройстве вместе с отчётом.</li>
+  <li><b>Микрофон:</b> проверка динамиков и микрофонов, вибромотор определяется по звуку. Записи, если сохраняются, остаются на устройстве.</li>
+  <li><b>Face ID:</b> проверка, что Face ID работает. Приложение получает только ответ «прошло» или «не прошло», биометрические данные ему недоступны.</li>
+  <li><b>Движение:</b> проверка акселерометра и гироскопа.</li>
+  <li><b>Геопозиция, только во время использования:</b> проверка, что приёмник GPS ловит сигнал. Координаты не сохраняются и не передаются.</li>
+  <li><b>Bluetooth:</b> поиск устройств поблизости в течение 4 секунд, чтобы убедиться, что модуль работает. Подключений нет. В отчёт попадает только число найденных устройств, без имён и адресов.</li>
+  <li><b>Локальная сеть:</b> сервисный режим, по умолчанию выключен (см. ниже).</li>
+</ul>
 
-<h2>Contact</h2>
-<p>Questions: <a href="mailto:desna.gold@gmail.com">desna.gold@gmail.com</a></p>
+<h2>Сеть</h2>
+<p>Чтобы проверить, что Wi-Fi и сотовая связь передают данные, приложение запрашивает служебную страницу Apple captive.apple.com. О телефоне при этом ничего не передаётся.</p>
+
+<h2>Как отчёт попадает к сотруднику</h2>
+<p>Программа приёмки на компьютере забирает отчёт по кабелю, когда устройство подключено к этому компьютеру. Передача по локальной сети работает, только если специалист сам настроил её на своём рабочем месте. По умолчанию она выключена и удалённо не включается. В обоих случаях отчёт уходит только на компьютер сотрудника, который проводит приёмку.</p>
+
+<h2>Хранение и удаление</h2>
+<p>Отчёты хранятся в папке приложения на устройстве. Удаление приложения стирает все его данные.</p>
+
+<h2>Контакты</h2>
+<p>Вопросы по приложению: <a href="mailto:info@metrity.tech">info@metrity.tech</a>, сайт <a href="https://metrity.ru">metrity.ru</a>.<br>
+Разработчик приложения в App Store: ООО «Ломбард Пионер».</p>
 
 <hr>
 
-<h1>Политика конфиденциальности (RU)</h1>
-<p class="muted">Действует с 28 июля 2026</p>
+<h1 lang="en">Metrity app privacy policy</h1>
+<p class="muted" lang="en">Metrity app for iPhone and iPad. Effective December 4, 2026.</p>
 
-<p><strong>CheckPhone Tests не собирает, не передаёт и не продаёт персональные данные.</strong>
-Вся диагностика выполняется на самом устройстве.</p>
+<div lang="en">
+<p class="lead">Metrity does not collect personal data and does not share it with us or any third party. All checks run on the device itself.</p>
 
-<p>Приложение проверяет железо iPhone (экран, камеры, звук, датчики, Face&nbsp;ID, кнопки,
-SIM/связь) и сохраняет отчёт (JSON) локально в папке Documents приложения. Аккаунтов,
-аналитики, рекламы и трекеров нет; сетевых запросов в обычной работе нет. Камера и микрофон
-используются только в момент соответствующего теста, материалы тестов остаются на устройстве.</p>
+<h2>What the app does</h2>
+<p>Metrity checks iPhone and iPad hardware: touchscreen and display, buttons, cameras and flash, Face ID or Touch ID, speakers, microphone and vibration motor, sensors, GPS, Wi-Fi, Bluetooth, SIM and cellular, storage, battery, CPU and GPU. The result is saved as a report (a JSON file) in the app's folder on the device.</p>
 
-<p><em>Сервисный режим (по умолчанию выключен):</em> если специалист сервиса явно настроил
-свой стенд, готовый отчёт может быть передан на компьютер этого специалиста по локальной
-сети или кабелю. По умолчанию это не происходит и удалённо не включается.</p>
+<h2>What the app does not have</h2>
+<p>No accounts, analytics, advertising or trackers. The app does not build a user profile and does not link any data to you.</p>
 
-<p>Отчёты хранятся, пока вы их не удалите (Файлы → На iPhone → CheckPhone Tests) или не
-удалите приложение. Контакт: <a href="mailto:desna.gold@gmail.com">desna.gold@gmail.com</a></p>
+<h2>Permissions and why they are needed</h2>
+<ul>
+  <li><b>Camera:</b> tests the rear and front cameras, the flash and dust on the lens. Test frames, if saved, stay on the device with the report.</li>
+  <li><b>Microphone:</b> tests speakers and microphones; the vibration motor is detected by sound. Recordings, if saved, stay on the device.</li>
+  <li><b>Face ID:</b> checks that Face ID works. The app only receives a pass or fail answer and has no access to biometric data.</li>
+  <li><b>Motion:</b> tests the accelerometer and gyroscope.</li>
+  <li><b>Location, while using the app:</b> checks that the GPS receiver gets a signal. Coordinates are not saved or sent.</li>
+  <li><b>Bluetooth:</b> a 4-second scan for nearby devices to confirm the module works. No connections are made. The report only gets the number of devices found, without names or addresses.</li>
+  <li><b>Local network:</b> service mode, off by default (see below).</li>
+</ul>
+
+<h2>Network</h2>
+<p>To check that Wi-Fi and cellular can carry data, the app requests Apple's service page captive.apple.com. Nothing about the device is sent.</p>
+
+<h2>How the report reaches the staff member</h2>
+<p>The intake program on the computer collects the report over a cable while the device is connected to that computer. Transfer over the local network works only if a technician has set it up at their own workstation. It is off by default and cannot be turned on remotely. In both cases the report goes only to the computer of the staff member doing the intake.</p>
+
+<h2>Storage and deletion</h2>
+<p>Reports are stored in the app's folder on the device. Deleting the app erases all of its data.</p>
+
+<h2>Contact</h2>
+<p>Questions about the app: <a href="mailto:info@metrity.tech">info@metrity.tech</a>, website <a href="https://metrity.ru">metrity.ru</a>.<br>
+App Store developer: LOMBARD PIONER, OOO.</p>
+</div>
+
 </body>
 </html>
